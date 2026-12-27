@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -e
+git diff --cached --name-only --diff-filter=ACMR | bash scripts/check-filenames.sh
+gitleaks git --pre-commit --staged --redact --verbose .

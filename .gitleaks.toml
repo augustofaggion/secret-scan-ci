@@ -1,0 +1,15 @@
+title = "secret-scanning-ci rules"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "hardcoded-password"
+description = "Password written directly in a file"
+regex = '''(?i)(?:password|passwd|pwd)["']?[ \t]*[:=][ \t]*["']?([^\s"'$<{]{8,})'''
+secretGroup = 1
+keywords = ["password", "passwd", "pwd"]
+
+# Reading a password from the environment is fine
+[[rules.allowlists]]
+regexes = ['''^(process\.env|import\.meta\.env|os\.environ)''']
