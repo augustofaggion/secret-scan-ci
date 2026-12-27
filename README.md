@@ -1,6 +1,6 @@
 # Secret Scanning CI
 
-![secret-scan](https://github.com/augustofaggion/secret-scanning-ci/actions/workflows/secret-scan.yml/badge.svg)
+![secret-scan](https://github.com/augustofaggion/secret-scan-ci/actions/workflows/secret-scan.yml/badge.svg)
 
 Layered protection against committing passwords, keys and `.env` files, built with Gitleaks, Git hooks and GitHub Actions.
 
